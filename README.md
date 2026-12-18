@@ -10,11 +10,11 @@ Welcome. This repository holds a curated selection of public reference guides an
 
 ## Curated Link Guides: Release v5 (December 16, 2026)
 
-1,076 curated primary resource placements across 8 numbered topical guides (Guides 01 through 08), a master directory, and 56 active platform profiles in the companion Tools reference. Baseline link verification completed December 10, 2026 (YouTube public-listing checks completed December 16, 2026).
+1,076 curated primary resource placements across 8 numbered topical guides (Guides 01 through 08), a master directory, and 56 active platform profiles in the companion Tools reference. Baseline link checks completed December 10, 2026 (YouTube public listings confirmed December 16, 2026).
 
 Click **Open PDF** below to view any guide directly in your browser with clickable links.
 
-- **Overview and Guide Directory** (Directory of all 9 guides): [Open PDF](https://sjcoker.github.io/shared/links/pdfs/00_Library_Overview_v5.pdf). Master directory explaining how to use the collection, verification terminology, Data Exposure Levels (0 to 4), and scope of every standalone guide.
+- **Overview and Guide Directory** (Directory of all 9 guides): [Open PDF](https://sjcoker.github.io/shared/links/pdfs/00_Library_Overview_v5.pdf). Master directory explaining how to use the collection, link-check terminology, Data Exposure Levels (0 to 4), and scope of every standalone guide.
 - **Guide 01: Genetic Genealogy Quick-Start Guide** (37 curated entries): [Open PDF](https://sjcoker.github.io/shared/links/pdfs/01_DNA_Quick_Start_v5.pdf). Beginner-friendly 7-step starting pathway covering core genetics, ethics and informed consent first, testing company comparisons, clustering, and introductory Y-DNA and mtDNA guides.
 - **Guide 02: Autosomal DNA, Clustering, X-DNA, Organization, and Tools** (323 curated entries): [Open PDF](https://sjcoker.github.io/shared/links/pdfs/02_Autosomal_Clustering_and_Tools_v5.pdf). Comprehensive autosomal DNA reference covering terminology, blogs, methodology, webinars, segment mechanics, DNA Painter, WATO, visual phasing, clustering, X-DNA, GEDmatch, DNAGedcom, Borland Genetics, BanyanDNA, GEDminer, GDAT, Stemma, testing company help portals, and adoption/NPE support.
 - **Guide 03: Y-DNA, Big Y-700, mtDNA, Mitotree, and Group Projects** (96 curated entries): [Open PDF](https://sjcoker.github.io/shared/links/pdfs/03_YDNA_BigY_and_mtDNA_v5.pdf). Y-DNA STR and Big Y-700 testing, FamilyTreeDNA Discover, Decoding Us, YSEQ Clade Finder, SAPP, modern mitochondrial DNA (Mitotree and mtDNA Discover), and group project administration.
@@ -30,5 +30,5 @@ Click **Open PDF** below to view any guide directly in your browser with clickab
 ## About and Educational Disclaimer
 
 - **Compiled and Curated By**: Steven James Coker (Release v5, December 16, 2026).
-- **Educational Purpose and Non-Endorsement**: Resources are compiled for educational and research purposes. Technical link availability on the verification date does not constitute endorsement of third-party products, services, scientific claims, pricing, or privacy practices; external websites may change after publication.
+- **Educational Purpose and Non-Endorsement**: Resources are compiled for educational and research purposes. Technical link availability on the check date does not constitute endorsement of third-party products, services, scientific claims, pricing, or privacy practices; external websites may change after publication.
 - **Privacy and Attribution**: Independently review terms and privacy policies before uploading personal genealogical trees or genetic data. Intellectual property rights in all linked materials remain with their respective authors and publishers. You may share links to these guides for non-commercial educational use with attribution.
