@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shared Research Materials | Steven James Coker</title>
+  <style>
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --text: #1c2430;
+  --muted: #4b5563;
+  --border: #dce2ea;
+  --accent: #1d4e89;
+  --accent-hover: #143866;
+  --accent-soft: #eaf2fb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+}
+header.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 1.5rem;
+}
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.4rem;
+}
+h1 {
+  margin: 0 0 0.6rem;
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+h2 {
+  font-size: 1.25rem;
+  margin: 2rem 0 0.85rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.35rem;
+}
+p.lead {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+.meta-list {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+.meta-list li { margin-bottom: 0.25rem; }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.52rem 0.95rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+}
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+.btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+.btn-secondary {
+  background: var(--surface);
+  color: var(--accent);
+}
+.btn-secondary:hover { background: var(--accent-soft); }
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem 1.4rem;
+}
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+}
+.card-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.card h3 {
+  margin: 0.2rem 0 0.45rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+.notice {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.notice ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
+.notice li { margin-bottom: 0.4rem; }
+.breadcrumb {
+  font-size: 0.9rem;
+  margin-bottom: 0.9rem;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.breadcrumb a:hover { text-decoration: underline; }
+footer {
+  margin-top: 2.25rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+  text-align: center;
+}
+footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">Public Reference Collection</p>
+      <h1>Shared Research Materials</h1>
+      <p class="lead">A curated selection of public reference guides and research documents shared by Steven James Coker for educational and family history research.</p>
+    </header>
+
+    <h2>Available Collections</h2>
+    <div class="card-grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="badge">Release v5</span>
+          <span class="card-meta">Updated December 16, 2026 | 10 Standalone PDFs | 1,076 Curated Placements</span>
+        </div>
+        <h3>Curated Genetic Genealogy, DNA, Newspapers, AI, and Historical Link Guides</h3>
+        <p>Ten standalone PDF guides spanning beginner DNA quick-start steps, autosomal clustering and third-party tools, Y-DNA/Big Y-700 and mtDNA/Mitotree, AI and ethics, regional DNA and haplogroups, South Carolina and general genealogy (including 67 societies), bioinformatics and historical references, 79 curated public YouTube tutorials, and a 56-platform Tool Vetting and Reputation report.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="links/">Browse All 10 Guides</a>
+          <a class="btn btn-secondary" href="links/Release_v5_All_10_PDFs.zip" download>Download ZIP (1.80 MB)</a>
+          <a class="btn btn-secondary" href="https://github.com/sjcoker/shared">View on GitHub</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="notice">
+      <strong>Educational Purpose, Privacy, and Attribution</strong>
+      <ul>
+        <li><strong>Educational Use and Non-Endorsement</strong>: Materials are compiled for educational and research purposes. Technical link availability does not constitute endorsement of third-party products, services, scientific claims, pricing, or privacy practices.</li>
+        <li><strong>Privacy</strong>: Independently review terms and privacy policies before uploading personal genealogical trees or genetic data to any external website.</li>
+        <li><strong>Attribution</strong>: Intellectual property rights in all linked external resources remain with their respective authors and publishers.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Curated by Steven James Coker | <a href="https://github.com/sjcoker/shared">GitHub Repository</a>
+    </footer>
+  </main>
+</body>
+</html>
