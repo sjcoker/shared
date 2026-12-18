@@ -6,7 +6,7 @@ Welcome. This repository holds a curated selection of public reference guides an
 
 ## Available Collections
 
-- **Curated Link Guides (Release v5, December 16, 2026)**: [Browse Web Page](https://sjcoker.github.io/shared/links/); [Browse Folder](links/); [Download All 10 PDFs (1.80 MB)](https://sjcoker.github.io/shared/links/Release_v5_All_10_PDFs.zip)
+- **Curated Link Guides (Release v5, December 16, 2026)**: [Browse Web Page](https://sjcoker.github.io/shared/links/); [Download All 10 PDFs (1.80 MB)](https://sjcoker.github.io/shared/links/Release_v5_All_10_PDFs.zip)
 
 ## Curated Link Guides: Release v5 (December 16, 2026)
 
