@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Curated Link Guides (Release v5) | Steven James Coker</title>
+  <title>Curated Link Guides (Release v6) | Steven James Coker</title>
   <style>
 :root {
   --bg: #f7f8fa;
@@ -134,6 +134,26 @@ p.lead {
   color: var(--muted);
   font-size: 0.94rem;
 }
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  margin-top: 1.25rem;
+  font-size: 0.94rem;
+  color: var(--text);
+}
+.panel ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+.panel li {
+  margin-bottom: 0.42rem;
+  color: var(--muted);
+}
+.panel li strong { color: var(--text); }
+.panel a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.panel a:hover { text-decoration: underline; }
 .notice {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -145,6 +165,7 @@ p.lead {
 }
 .notice ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
 .notice li { margin-bottom: 0.4rem; }
+.notice a { color: var(--accent); font-weight: 600; }
 .breadcrumb {
   font-size: 0.9rem;
   margin-bottom: 0.9rem;
@@ -165,148 +186,184 @@ footer a { color: var(--accent); }
   <main class="container">
     <nav class="breadcrumb"><a href="../">Shared Home</a> / Curated Link Guides</nav>
     <header class="hero">
-      <p class="eyebrow">Release v5 (December 16, 2026)</p>
+      <p class="eyebrow">Release v6 (December 20, 2026)</p>
       <h1>Genetic Genealogy and Family History Research Resource Guides</h1>
-      <p class="lead">Each PDF below is designed to stand alone so you can read or share a single topic without needing the full collection. Newcomers should start with Guide 01 (Quick-Start Guide).</p>
+      <p class="lead">Each guide stands alone. If you are new to genetic genealogy, start with Guide 01. For a specific question, choose a topic from the quick router or directory below. The companion report explains how individual tools handle your data.</p>
       <ul class="meta-list">
         <li><strong>Compiled and Curated By</strong>: Steven James Coker</li>
-        <li><strong>Collection Scope</strong>: 1,076 curated primary resource placements across Guides 01 through 08, plus 56 active platform profiles in the companion Tools report</li>
-        <li><strong>Baseline Link Check</strong>: December 10, 2026 (YouTube public listings confirmed December 16, 2026)</li>
+        <li><strong>Collection Scope</strong>: 1,060 curated primary resource placements (1,019 distinct primary website addresses) across Guides 01 through 08, plus 56 active platform profiles in the companion report</li>
+        <li><strong>Link-Check Date</strong>: December 18, 2026 (full live-link and Guide 08 YouTube public-listing sweep)</li>
       </ul>
       <div class="actions">
-        <a class="btn btn-primary" href="Release_v5_All_10_PDFs.zip" download>Download All 10 PDFs as ZIP (1.80 MB)</a>
+        <a class="btn btn-primary" href="Release_v6_All_10_PDFs.zip" download>Download All 10 PDFs as ZIP (1.93 MB)</a>
+        <a class="btn btn-secondary" href="Flyer_Genetic_Genealogy_Guides_v6.pdf" target="_blank" rel="noopener">Printable 1-Page Flyer with QR Code (36 KB)</a>
         <a class="btn btn-secondary" href="https://github.com/sjcoker/shared">View on GitHub</a>
       </div>
     </header>
 
-    <h2>Standalone PDF Guides in Release v5</h2>
+    <h2>Which Guide Do I Need?</h2>
+    <section class="panel">
+      <ul>
+        <li><strong>Just getting started with DNA testing?</strong> <a href="pdfs/01_DNA_Quick_Start_v6.pdf" target="_blank" rel="noopener">Guide 01: Quick-Start Guide</a></li>
+        <li><strong>Working on autosomal matches, clustering, DNA Painter, WATO, or raw-DNA transfers?</strong> <a href="pdfs/02_Autosomal_Clustering_and_Tools_v6.pdf" target="_blank" rel="noopener">Guide 02: Autosomal DNA and Tools</a></li>
+        <li><strong>Researching Y-DNA, Big Y-700, mtDNA, Mitotree, or surname group projects?</strong> <a href="pdfs/03_YDNA_BigY_and_mtDNA_v6.pdf" target="_blank" rel="noopener">Guide 03: Y-DNA and mtDNA</a></li>
+        <li><strong>Exploring AI genealogy workflows, IGG ethics, privacy, or raw-data health tools?</strong> <a href="pdfs/04_AI_IGG_Ethics_and_Health_DNA_v6.pdf" target="_blank" rel="noopener">Guide 04: AI, IGG, Ethics, and Health DNA</a></li>
+        <li><strong>Looking for R1b/mtDNA H references, example FTDNA projects, or regional/endogamy DNA studies?</strong> <a href="pdfs/05_Haplogroup_and_Regional_DNA_v6.pdf" target="_blank" rel="noopener">Guide 05: Haplogroups and Regional DNA</a></li>
+        <li><strong>Searching South Carolina, Southeastern U.S., or general newspapers, archives, and 67 societies?</strong> <a href="pdfs/06_Newspapers_and_General_Genealogy_v6.pdf" target="_blank" rel="noopener">Guide 06: Newspapers and General Genealogy</a></li>
+        <li><strong>Digging into whole-genome sequencing (WGS), bioinformatics, or scholarly historical references?</strong> <a href="pdfs/07_Misc_Historical_and_Reference_v6.pdf" target="_blank" rel="noopener">Guide 07: Population Genetics and References</a></li>
+        <li><strong>Prefer watching curated YouTube lectures, walkthroughs, and webinar series?</strong> <a href="pdfs/08_Video_Tutorials_and_Webinars_v6.pdf" target="_blank" rel="noopener">Guide 08: Video Tutorials and Webinars</a></li>
+        <li><strong>Want to check a tool&#x27;s history, privacy model, and Data Exposure Level before uploading data?</strong> <a href="pdfs/Tool_Vetting_and_Reputation_v6.pdf" target="_blank" rel="noopener">Companion Report: Tool Vetting and Reputation</a></li>
+      </ul>
+    </section>
+
+    <h2>What's New in Release v6</h2>
+    <section class="panel">
+      <ul>
+        <li><strong>Clearer Resource Descriptions</strong>: Expanded plain-English titles and summaries help readers identify useful resources. Standardized indicators provide clear guidance on experience level, access requirements, cost, and privacy considerations.</li>
+        <li><strong>Updated DNA Transfer Guidance</strong>: A consolidated December 2026 reference summarizes raw DNA transfer compatibility among AncestryDNA, MyHeritage, FamilyTreeDNA, 23andMe, GEDmatch, and Living DNA.</li>
+        <li><strong>Improved Navigation</strong>: Numbered section directories have been added to Guide 02 and Guide 06 to help readers locate specific subjects more quickly.</li>
+        <li><strong>Enhanced Privacy and Security Information</strong>: Additional guidance distinguishes local data processing, optional public sharing, third-party processing, and genetic database participation.</li>
+        <li><strong>Checked and Updated Resources</strong>: Release v6 contains 1,060 resource placements representing 1,019 distinct primary website addresses across eight topical guides, link-checked on December 18, 2026. Sixteen resources were retired and three were relocated between guides, with change notices in each affected guide helping returning readers locate replacements and understand significant updates.</li>
+      </ul>
+    </section>
+
+    <h2>Standalone PDF Guides in Release v6</h2>
     <div class="card-grid">
       <article class="card">
         <div class="card-top">
           <span class="badge">Start Here</span>
-          <span class="card-meta">Directory of all 9 guides | 2 pages | 72 KB</span>
+          <span class="card-meta">Directory of all 9 guides | 3 pages | 78 KB</span>
         </div>
         <h3>Overview and Guide Directory</h3>
-        <p>Master directory explaining how to use the collection, link-check terminology, Data Exposure Levels (0 to 4), and scope of every standalone guide.</p>
+        <p>Master directory explaining how to use the collection, What&#x27;s New in Release v6, link-check terminology, Data Exposure Levels (0 to 4), and scope of every standalone guide.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/00_Library_Overview_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/00_Library_Overview_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/00_Library_Overview_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/00_Library_Overview_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Beginner</span>
-          <span class="card-meta">37 curated entries | 5 pages | 155 KB</span>
+          <span class="card-meta">37 curated entries | 5 pages | 148 KB</span>
         </div>
         <h3>Guide 01: Genetic Genealogy Quick-Start Guide</h3>
-        <p>Beginner-friendly 7-step starting pathway covering core genetics, ethics and informed consent first, testing company comparisons, clustering, and introductory Y-DNA and mtDNA guides.</p>
+        <p>Seven steps for beginners covering DNA inheritance, informed consent, test selection, Leeds Method match clustering, Y-DNA, and mtDNA.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/01_DNA_Quick_Start_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/01_DNA_Quick_Start_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/01_DNA_Quick_Start_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/01_DNA_Quick_Start_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Autosomal</span>
-          <span class="card-meta">323 curated entries | 22 pages | 649 KB</span>
+          <span class="card-meta">315 curated entries | 25 pages | 662 KB</span>
         </div>
         <h3>Guide 02: Autosomal DNA, Clustering, X-DNA, Organization, and Tools</h3>
-        <p>Comprehensive autosomal DNA reference covering terminology, blogs, methodology, webinars, segment mechanics, DNA Painter, WATO, visual phasing, clustering, X-DNA, GEDmatch, DNAGedcom, Borland Genetics, BanyanDNA, GEDminer, GDAT, Stemma, testing company help portals, and adoption/NPE support.</p>
+        <p>Comprehensive autosomal DNA reference with a numbered Section Directory, December 2026 Raw-DNA Transfer Compatibility Snapshot, segment mechanics, DNA Painter, WATO, visual phasing, clustering, X-DNA, GEDmatch, DNAGedcom, Borland Genetics, BanyanDNA, GEDminer, GDAT, Stemma, testing company help portals, and adoption/NPE support.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/02_Autosomal_Clustering_and_Tools_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/02_Autosomal_Clustering_and_Tools_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/02_Autosomal_Clustering_and_Tools_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/02_Autosomal_Clustering_and_Tools_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Y-DNA &amp; mtDNA</span>
-          <span class="card-meta">96 curated entries | 8 pages | 245 KB</span>
+          <span class="card-meta">95 curated entries | 9 pages | 244 KB</span>
         </div>
         <h3>Guide 03: Y-DNA, Big Y-700, mtDNA, Mitotree, and Group Projects</h3>
         <p>Y-DNA STR and Big Y-700 testing, FamilyTreeDNA Discover, Decoding Us, YSEQ Clade Finder, SAPP, modern mitochondrial DNA (Mitotree and mtDNA Discover), and group project administration.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/03_YDNA_BigY_and_mtDNA_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/03_YDNA_BigY_and_mtDNA_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/03_YDNA_BigY_and_mtDNA_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/03_YDNA_BigY_and_mtDNA_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">AI &amp; Ethics</span>
-          <span class="card-meta">61 curated entries | 6 pages | 194 KB</span>
+          <span class="card-meta">59 curated entries | 7 pages | 191 KB</span>
         </div>
         <h3>Guide 04: AI in Genealogy, IGG, Ethics, Privacy, and Health DNA</h3>
         <p>AI tools and genealogy prompts, Investigative Genetic Genealogy (IGG) standards and forensics, privacy and ethics, VirusTotal URL safety checks, and raw-data health tools (with clinical disclaimer).</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/04_AI_IGG_Ethics_and_Health_DNA_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/04_AI_IGG_Ethics_and_Health_DNA_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/04_AI_IGG_Ethics_and_Health_DNA_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/04_AI_IGG_Ethics_and_Health_DNA_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Regional DNA</span>
-          <span class="card-meta">72 curated entries | 6 pages | 181 KB</span>
+          <span class="card-meta">72 curated entries | 6 pages | 186 KB</span>
         </div>
         <h3>Guide 05: Haplogroups, Group Projects, Regional DNA, and Population Studies</h3>
         <p>Selective haplogroup references (R1b, R-P312, R-L21, R-U106, mtDNA H), example FamilyTreeDNA group projects, Scots-Irish and British Isles DNA, Palatine/Appalachian endogamy, and specialized population studies.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/05_Haplogroup_and_Regional_DNA_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/05_Haplogroup_and_Regional_DNA_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/05_Haplogroup_and_Regional_DNA_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/05_Haplogroup_and_Regional_DNA_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Genealogy</span>
-          <span class="card-meta">315 curated entries | 22 pages | 629 KB</span>
+          <span class="card-meta">312 curated entries | 23 pages | 621 KB</span>
         </div>
         <h3>Guide 06: South Carolina, Southeastern U.S., Newspapers, and Genealogy</h3>
-        <p>South Carolina, Southeastern U.S., and general genealogical research resources, historical newspapers, regional archives, military records, cemeteries, software and maps, and a directory of 67 Genealogical and Family History Societies.</p>
+        <p>Numbered Section Directory covering South Carolina, Southeastern U.S., and general genealogical research resources, historical newspapers, regional archives, military records, cemeteries, software and maps, and a directory of 67 Genealogical and Family History Societies.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/06_Newspapers_and_General_Genealogy_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/06_Newspapers_and_General_Genealogy_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/06_Newspapers_and_General_Genealogy_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/06_Newspapers_and_General_Genealogy_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Reference</span>
-          <span class="card-meta">93 curated entries | 7 pages | 229 KB</span>
+          <span class="card-meta">91 curated entries | 9 pages | 248 KB</span>
         </div>
-        <h3>Guide 07: Population Genetics, Bioinformatics, and Historical References</h3>
+        <h3>Guide 07: Population Genetics, Bioinformatics, and Specialized Historical References</h3>
         <p>Population genetics, bioinformatics and whole-genome sequencing (WGS) guides, secondary historical scholarship, epitaphs, and reference reading.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/07_Misc_Historical_and_Reference_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/07_Misc_Historical_and_Reference_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/07_Misc_Historical_and_Reference_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/07_Misc_Historical_and_Reference_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Video Library</span>
-          <span class="card-meta">79 public placements | 12 pages | 302 KB</span>
+          <span class="card-meta">79 public placements | 12 pages | 292 KB</span>
         </div>
-        <h3>Guide 08: Video Tutorials, Webinars, and YouTube Channels</h3>
+        <h3>Guide 08: Video Tutorials, Webinars, and Curated YouTube Channels</h3>
         <p>Curated YouTube video library (66 videos, 9 channels, 4 playlists) covering autosomal clustering, DNA Painter, endogamy, visual phasing, Big Y-700, Mitotree and mtDNA Discover, group project administration, genetics science, and AI genealogy workflows.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/08_Video_Tutorials_and_Webinars_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/08_Video_Tutorials_and_Webinars_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/08_Video_Tutorials_and_Webinars_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/08_Video_Tutorials_and_Webinars_v6.pdf" download>Download PDF</a>
         </div>
       </article>
       <article class="card">
         <div class="card-top">
           <span class="badge">Tool Vetting</span>
-          <span class="card-meta">56 active platforms | 13 pages | 323 KB</span>
+          <span class="card-meta">56 active platforms | 13 pages | 316 KB</span>
         </div>
         <h3>Companion Report: Genetic Genealogy Tools: Features, History, Privacy, and Reputation</h3>
-        <p>Features, ICANN RDAP and Wayback Machine history, Data Exposure Classification (Levels 0 to 4), privacy models, and evidence-based community reputation assessments (plus 1 defanged hijacked-domain warning).</p>
+        <p>Features, ICANN RDAP and Wayback Machine history, Data Exposure Classification (Levels 0 to 4), privacy models, and evidence-based community reputation assessments (plus 2 warnings about repurposed domains).</p>
         <div class="actions">
-          <a class="btn btn-primary" href="pdfs/Tool_Vetting_and_Reputation_v5.pdf" target="_blank" rel="noopener">Open PDF</a>
-          <a class="btn btn-secondary" href="pdfs/Tool_Vetting_and_Reputation_v5.pdf" download>Download PDF</a>
+          <a class="btn btn-primary" href="pdfs/Tool_Vetting_and_Reputation_v6.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-secondary" href="pdfs/Tool_Vetting_and_Reputation_v6.pdf" download>Download PDF</a>
         </div>
       </article>
     </div>
 
+    <h2>Corrections and Suggestions</h2>
+    <section class="panel">
+      <ul>
+        <li><strong>How to Submit Feedback</strong>: If you discover a broken link, outdated information, or a valuable resource that deserves consideration for a future edition, submit a note via <a href="https://github.com/sjcoker/shared/issues" target="_blank" rel="noopener">GitHub Issues</a> or check the curator profile at <a href="https://github.com/sjcoker" target="_blank" rel="noopener">https://github.com/sjcoker</a> for current contact information.</li>
+        <li><strong>What to Include</strong>: Please provide the guide title, resource title, website address, and a brief explanation of the suggested correction or addition.</li>
+        <li><strong>Privacy Reminder</strong>: Please do not submit raw DNA files, private family trees, account credentials, or confidential information about living individuals.</li>
+      </ul>
+    </section>
+
     <section class="notice">
       <strong>Link-Check Terminology, Data Exposure Levels, and Disclaimers</strong>
       <ul>
-        <li><strong>Link Checking vs. Content Endorsement</strong>: A checked HTTP link or confirmed public YouTube listing reflects technical availability on the check date, not endorsement of third-party scientific claims, software security, pricing, or privacy policies.</li>
+        <li><strong>Link Checks vs. Content Endorsement</strong>: Link checks record whether a page or public YouTube listing was available on the date checked. They do not confirm scientific claims, software security, pricing, or privacy policies.</li>
         <li><strong>Data Exposure Classification (Levels 0 to 4)</strong>: Level 0 = Reference Only; Level 1 = Limited Research Inputs (cM totals or segment coordinates); Level 2 = Local Sensitive-Data Processing; Level 3 = Third-Party Data Processing; Level 4 = Genetic Database Participation. Exposure levels describe data sharing rather than safety scores.</li>
         <li><strong>Educational Purpose and Privacy</strong>: Compiled for educational and research purposes. Website availability, pricing, functionality, ownership, and terms of service may change after publication. Independently review privacy policies before uploading personal trees or DNA files.</li>
         <li><strong>Attribution</strong>: Intellectual property rights in all linked materials remain with their respective authors and publishers.</li>
@@ -314,7 +371,7 @@ footer a { color: var(--accent); }
     </section>
 
     <footer>
-      <a href="../">Shared Home</a> | <a href="https://github.com/sjcoker/shared">GitHub Repository</a> | Release v5 (December 16, 2026)
+      <a href="../">Shared Home</a> | <a href="https://github.com/sjcoker">GitHub Profile</a> | <a href="https://github.com/sjcoker/shared">GitHub Repository</a> | Release v6 (December 20, 2026)
     </footer>
   </main>
 </body>
