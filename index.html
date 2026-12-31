@@ -23,162 +23,73 @@ body {
   color: var(--text);
   background: var(--bg);
 }
-.container {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 2rem 1.25rem 3.5rem;
-}
+.container { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 3.5rem; }
 header.hero {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 5px solid var(--accent);
-  border-radius: 10px;
-  padding: 1.75rem 2rem;
-  margin-bottom: 1.5rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-top: 5px solid var(--accent); border-radius: 10px;
+  padding: 1.75rem 2rem; margin-bottom: 1.5rem;
 }
 .eyebrow {
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin: 0 0 0.4rem;
+  font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em;
+  text-transform: uppercase; color: var(--accent); margin: 0 0 0.4rem;
 }
-h1 {
-  margin: 0 0 0.6rem;
-  font-size: 1.75rem;
-  line-height: 1.25;
-}
+h1 { margin: 0 0 0.6rem; font-size: 1.75rem; line-height: 1.25; }
 h2 {
-  font-size: 1.25rem;
-  margin: 2rem 0 0.85rem;
-  color: var(--text);
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 0.35rem;
+  font-size: 1.25rem; margin: 2rem 0 0.85rem; color: var(--text);
+  border-bottom: 1px solid var(--border); padding-bottom: 0.35rem;
 }
-p.lead {
-  margin: 0.5rem 0 0;
-  color: var(--muted);
-  font-size: 1rem;
-}
-.meta-list {
-  margin: 1rem 0 0;
-  padding-left: 1.25rem;
-  color: var(--muted);
-  font-size: 0.94rem;
-}
+p.lead { margin: 0.5rem 0 0; color: var(--muted); font-size: 1rem; }
+.meta-list { margin: 1rem 0 0; padding-left: 1.25rem; color: var(--muted); font-size: 0.94rem; }
 .meta-list li { margin-bottom: 0.25rem; }
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-top: 1.15rem;
-}
+.actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.0rem; }
 .btn {
-  display: inline-block;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.92rem;
-  padding: 0.52rem 0.95rem;
-  border-radius: 6px;
+  display: inline-block; text-decoration: none; font-weight: 600;
+  font-size: 0.90rem; padding: 0.48rem 0.90rem; border-radius: 6px;
   border: 1px solid var(--accent);
 }
-.btn-primary {
-  background: var(--accent);
-  color: #ffffff;
-}
+.btn-primary { background: var(--accent); color: #ffffff; }
 .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
-.btn-secondary {
-  background: var(--surface);
-  color: var(--accent);
-}
+.btn-secondary { background: var(--surface); color: var(--accent); }
 .btn-secondary:hover { background: var(--accent-soft); }
-.card-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
+.card-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
 .card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.25rem 1.4rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.25rem 1.4rem;
 }
-.card-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.55rem;
-  margin-bottom: 0.4rem;
-}
+.card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; margin-bottom: 0.4rem; }
 .badge {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 600;
-  background: var(--accent-soft);
-  color: var(--accent);
-  padding: 0.16rem 0.55rem;
-  border-radius: 999px;
+  display: inline-block; font-size: 0.78rem; font-weight: 600;
+  background: var(--accent-soft); color: var(--accent);
+  padding: 0.16rem 0.55rem; border-radius: 999px;
 }
-.card-meta {
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-.card h3 {
-  margin: 0.2rem 0 0.45rem;
-  font-size: 1.08rem;
-  line-height: 1.35;
-}
-.card p {
-  margin: 0 0 0.85rem;
-  color: var(--muted);
-  font-size: 0.94rem;
-}
+.card-meta { font-size: 0.85rem; color: var(--muted); }
+.card h3 { margin: 0.2rem 0 0.45rem; font-size: 1.08rem; line-height: 1.35; }
+.card p { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.94rem; }
+.perm-note { margin: 0.55rem 0 0; font-size: 0.84rem; color: var(--muted); }
+.perm-note a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.perm-note a:hover { text-decoration: underline; }
 .panel {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.2rem 1.4rem;
-  margin-top: 1.25rem;
-  font-size: 0.94rem;
-  color: var(--text);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.2rem 1.4rem; margin-top: 1.25rem;
+  font-size: 0.94rem; color: var(--text);
 }
-.panel ul {
-  margin: 0.5rem 0 0;
-  padding-left: 1.25rem;
-}
-.panel li {
-  margin-bottom: 0.42rem;
-  color: var(--muted);
-}
+.panel ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
+.panel li { margin-bottom: 0.42rem; color: var(--muted); }
 .panel li strong { color: var(--text); }
 .panel a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .panel a:hover { text-decoration: underline; }
 .notice {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.2rem 1.4rem;
-  margin-top: 1.5rem;
-  font-size: 0.92rem;
-  color: var(--muted);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.2rem 1.4rem; margin-top: 1.5rem;
+  font-size: 0.92rem; color: var(--muted);
 }
 .notice ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
 .notice li { margin-bottom: 0.4rem; }
 .notice a { color: var(--accent); font-weight: 600; }
-.breadcrumb {
-  font-size: 0.9rem;
-  margin-bottom: 0.9rem;
-  color: var(--muted);
-}
+.breadcrumb { font-size: 0.9rem; margin-bottom: 0.9rem; color: var(--muted); }
 .breadcrumb a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .breadcrumb a:hover { text-decoration: underline; }
-footer {
-  margin-top: 2.25rem;
-  font-size: 0.86rem;
-  color: var(--muted);
-  text-align: center;
-}
+footer { margin-top: 2.25rem; font-size: 0.86rem; color: var(--muted); text-align: center; }
 footer a { color: var(--accent); }
 </style>
 </head>
@@ -194,15 +105,15 @@ footer a { color: var(--accent); }
     <div class="card-grid">
       <article class="card">
         <div class="card-top">
-          <span class="badge">Release v6</span>
-          <span class="card-meta">Updated December 20, 2026 | 10 Standalone PDFs | 1,060 Curated Placements</span>
+          <span class="badge">Release v7</span>
+          <span class="card-meta">Updated December 30, 2026 | 12 Standalone PDFs | 1,125 Curated Placements</span>
         </div>
-        <h3>Curated Genetic Genealogy, DNA, Newspapers, AI, and Historical Link Guides</h3>
-        <p>Ten standalone PDF guides spanning beginner DNA quick-start steps, autosomal clustering and December 2026 raw-DNA transfer compatibility, Y-DNA/Big Y-700 and mtDNA/Mitotree, AI and ethics, regional DNA and haplogroups, South Carolina and general genealogy (including 67 societies), bioinformatics and historical references, 79 curated public YouTube tutorials, and a 56-platform Tool Vetting and Reputation report.</p>
+        <h3>Curated Genetic Genealogy, DNA, Software, AI, Newspapers, and Historical Link Guides</h3>
+        <p>Twelve standalone PDF guides spanning beginner DNA quick-start steps, autosomal clustering and December 2026 raw-DNA transfer compatibility, Y-DNA/Big Y-700 and mtDNA/Mitotree, IGG and ethics, regional DNA and haplogroups, South Carolina and general genealogy (including 67 societies), bioinformatics and historical references, 79 curated public YouTube tutorials, 33 genealogy software and tree platforms, 58 AI genealogy tools, and a 56-platform Tool Vetting and Reputation report.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="links/">Browse All 10 Guides</a>
-          <a class="btn btn-secondary" href="links/Release_v6_All_10_PDFs.zip" download>Download ZIP (1.93 MB)</a>
-          <a class="btn btn-secondary" href="links/Flyer_Genetic_Genealogy_Guides_v6.pdf" target="_blank" rel="noopener">Printable Flyer (36 KB)</a>
+          <a class="btn btn-primary" href="links/">Browse All 12 Guides</a>
+          <a class="btn btn-secondary" href="links/Release_v7_All_12_PDFs.zip" download>Download ZIP (2.21 MB)</a>
+          <a class="btn btn-secondary" href="links/Flyer_Genetic_Genealogy_Guides_v7.pdf" target="_blank" rel="noopener">Printable Flyer (37 KB)</a>
           <a class="btn btn-secondary" href="https://github.com/sjcoker/shared">View on GitHub</a>
         </div>
       </article>
